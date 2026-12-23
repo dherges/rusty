@@ -1,0 +1,27 @@
+[
+  {
+    "isbn": "9798341607675",
+    "title": "Site Reliability Engineering (2nd Ed.)",
+    "done": false
+  },
+  {
+    "isbn": "9781098163532",
+    "title": "Building Resilient Distributed Systems",
+    "done": false
+  },
+  {
+    "isbn": "9781098156343",
+    "title": "Designing Distributed Systems (2nd Ed.)",
+    "done": true
+  },
+  {
+    "isbn": "9781098110192",
+    "title": "Kubernetes: Up and Running (3rd Ed.)",
+    "done": false
+  },
+  {
+    "isbn": "9781492034018",
+    "title": "Building Microservices (2nd Ed.)",
+    "done": false
+  }
+]
